@@ -160,7 +160,8 @@ const postsReducer = (state, action) => {
     'POSTS_LIST_COMPLETE': ({
       ...state,
       // merge in our new posts by id, overwriting duplicates
-      data: action.posts.reduce((collection, post) => ({ ...collection, [post.id]: post }), state.data),
+      data: action.payload.posts
+        .reduce((collection, post) => ({ ...collection, [post.id]: post }), state.data),
     }),
 
     /* ... */
