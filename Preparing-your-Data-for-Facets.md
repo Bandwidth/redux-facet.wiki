@@ -123,7 +123,7 @@ When the time comes to render, each facet will reference the same `posts` data t
 
 Note that redux-facet tooling will actually create and manage our `facets` store section for us. In most cases, we won't need to write any code for those actions, reducers, or selectors.
 
-# 2. Updating our Store
+## 2. Updating our Store
 
 Treating our store data as if it were a local database has some implications for how we update and 'query' it.
 
