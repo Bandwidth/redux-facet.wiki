@@ -98,17 +98,17 @@ The traditional Redux approach might be to create `feedFilters` and `profileFilt
   },
   facets: {
     feedPosts: {
-      filter: {
-        type: 'all',
-      },
+      filters: [
+        { type: 'autor', value: 'all' },
+      ],
       page: 1,
       pageSize: 30,
       error: 'Could not load posts list',
     },
     profilePosts: {
-      filter: {
-        type: 'userCreated',
-      },
+      filters: [
+        { type: 'author', value: 'activeUser' },
+      ],
       page: 0,
       pageSize: 10,
       error: 'Title is required',
